@@ -1,0 +1,10 @@
+{
+  "name": "أذان الشيعة الملكي",
+  "short_name": "أذان الشيعة",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070709",
+  "theme_color": "#d4af37",
+  "lang": "ar",
+  "dir": "rtl"
+}
